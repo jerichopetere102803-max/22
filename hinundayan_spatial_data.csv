@@ -1,0 +1,46 @@
+id,name,barangay,feature_type,risk_level,latitude,longitude,capacity_or_notes
+F01,Amaga Flood Indicator,Amaga,Flood,Low,10.3234,125.24672,Source-provided flood indicator point; not a hazard-zone boundary.
+F02,Ambao Flood Indicator,Ambao,Flood,High,10.337528,125.262245,Source-provided flood indicator point; not a hazard-zone boundary.
+F03,An-an Flood Indicator,An-an,Flood,High,10.387532,125.241337,Source-provided flood indicator point; not a hazard-zone boundary.
+F04,Baculod Flood Indicator,Baculod,Flood,High,10.363808,125.237689,Source-provided flood indicator point; not a hazard-zone boundary.
+F05,Biasong Flood Indicator,Biasong,Flood,High,10.341265,125.244298,Source-provided flood indicator point; not a hazard-zone boundary.
+F06,Bugho Flood Indicator,Bugho,Flood,High,10.365919,125.237761,Source-provided flood indicator point; not a hazard-zone boundary.
+F07,Cat-iwing Flood Indicator,Cat-iwing,Flood,High,10.317621,125.265026,Source-provided flood indicator point; not a hazard-zone boundary.
+F08,District I Flood Indicator,District I,Flood,High,10.349,125.245,Source-provided flood indicator point; not a hazard-zone boundary.
+F09,District II Flood Indicator,District II,Flood,High,10.346,125.248,Source-provided flood indicator point; not a hazard-zone boundary.
+F10,District III Flood Indicator,District III,Flood,High,10.349708,125.250793,Source-provided flood indicator point; not a hazard-zone boundary.
+F11,Hubasan Flood Indicator,Hubasan,Flood,High,10.335438,125.228248,Source-provided flood indicator point; not a hazard-zone boundary.
+F12,Lungsodaan Flood Indicator,Lungsodaan,Flood,High,10.3566,125.250374,Source-provided flood indicator point; not a hazard-zone boundary.
+F13,Navalita Flood Indicator,Navalita,Flood,High,10.34937,125.234814,Source-provided flood indicator point; not a hazard-zone boundary.
+F14,Sabang Flood Indicator,Sabang,Flood,High,10.359952,125.255951,Source-provided flood indicator point; not a hazard-zone boundary.
+F15,Sagbok Flood Indicator,Sagbok,Flood,High,10.31988,125.264168,Source-provided flood indicator point; not a hazard-zone boundary.
+L01,Cabulisan Landslide Indicator,Cabulisan,Landslide,High,10.344389,125.212369,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L02,Hubasan Landslide Indicator,Hubasan,Landslide,High,10.335438,125.228248,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L03,Sagbok Landslide Indicator,Sagbok,Landslide,High,10.31988,125.264168,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L04,Amaga Landslide Indicator,Amaga,Landslide,Moderate,10.3234,125.24672,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L05,Ambao Landslide Indicator,Ambao,Landslide,Moderate,10.337528,125.262245,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L06,An-an Landslide Indicator,An-an,Landslide,Moderate,10.387532,125.241337,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L07,Baculod Landslide Indicator,Baculod,Landslide,Moderate,10.363808,125.237689,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L08,Biasong Landslide Indicator,Biasong,Landslide,Moderate,10.341265,125.244298,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L09,Bugho Landslide Indicator,Bugho,Landslide,Moderate,10.365919,125.237761,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L10,Cat-iwing Landslide Indicator,Cat-iwing,Landslide,Moderate,10.317621,125.265026,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L11,Navalita Landslide Indicator,Navalita,Landslide,Moderate,10.34937,125.234814,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L12,Plaridel Landslide Indicator,Plaridel,Landslide,Moderate,10.315595,125.241022,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+L13,Sabang Landslide Indicator,Sabang,Landslide,Moderate,10.359952,125.255951,Source labels this location Low/Moderate; normalized to Moderate for display. Verify with authoritative hazard data.
+E01,Cabulisan MG Elementary School,Cabulisan,Evacuation Center,Safe,10.344389,125.212369,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E02,Cat-iwing MG Elementary School,Cat-iwing,Evacuation Center,Safe,10.317621,125.265026,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E03,Hinundayan Central School,District III,Evacuation Center,Safe,10.349708,125.250793,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E04,Hubasan Elementary School,Hubasan,Evacuation Center,Safe,10.335438,125.228248,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E05,Lungsodaan Elementary School,Lungsodaan,Evacuation Center,Safe,10.3566,125.250374,Facility status: Previously assessed. Verify current designation and operating status.
+E06,Amaga Elementary School,Amaga,Evacuation Center,Safe,10.3234,125.24672,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E07,Ambao Elementary School,Ambao,Evacuation Center,Safe,10.337528,125.262245,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E08,An-an Elementary School,An-an,Evacuation Center,Safe,10.387532,125.241337,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E09,Baculod Elementary School,Baculod,Evacuation Center,Safe,10.363808,125.237689,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E10,Biasong MG Elementary School,Biasong,Evacuation Center,Safe,10.341265,125.244298,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E11,Lungsodaan National High School,Lungsodaan,Evacuation Center,Safe,10.356653,125.249031,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E12,Navalita MG Elementary School,Navalita,Evacuation Center,Safe,10.34937,125.234814,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E13,Plaridel Elementary School,Plaridel,Evacuation Center,Safe,10.315595,125.241022,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E14,Sagbok Elementary School,Sagbok,Evacuation Center,Safe,10.31988,125.264168,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E15,Bugho Elementary School,Bugho,Evacuation Center,Safe,10.365919,125.237761,Facility status: Potential. School location; confirm official evacuation designation and operating status.
+E16,An-an Multipurpose Building,An-an,Evacuation Center,Safe,10.380787,125.239592,"Facility status: Proposed. DPWH project site; proposed facility, not confirmed operational."
+E17,Sabang Multipurpose Building,Sabang,Evacuation Center,Safe,10.359952,125.255951,"Facility status: Proposed. DPWH project site; proposed facility, not confirmed operational."
